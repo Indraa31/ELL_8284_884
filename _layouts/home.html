@@ -4,18 +4,30 @@ layout: default
 
 <div class="home">
 
-    <h1>{{ site.course_name }} <br /> <span style="font-size: 20px;color: #0006;">{{ site.course_semester }}</span></h1>
+    <h1>{{ site.course_name }} <br /> <span style="font-size: 20px;color: #0006;"> {{ site.course_semester }}
+            <!-- | <b><a -->
+            <!-- href="https://forms.gle/A3ZpHd3sB4ErSMA79">Subscribe</a> to Newsletter!</b></span></h1> -->
+        </span></h1>
     {% include announcements.html %}
-    
+    <!-- <br />
+    <center>
+<iframe width="100%" height="500" src="https://www.youtube.com/embed/videoseries?si=o1O0DR8CqqfOU30d&amp;list=PLqGkIjcOyrGnjyBHl4GE2S9kX47X96FH-" title="Intro to LLM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </center>
+</br> -->
     <h2>Course Description</h2>
     <p>{{ site.course_description }}</p>
 
-    
+    <!-- {{ content }} -->
 
     {% if site.data.previous_offering and site.data.previous_offering.offerings and
     site.data.previous_offering.offerings.size > 0 %}
     <h2>Previous Offerings</h2>
-    
+    <!--p>
+        The course was previously offered in 2024 by Prof. Tanmoy Chakraborty. This
+        course is designed to teach the students about recent advances in the field LLMs, building gradually from the
+        basics. While it is impossible to teach about all recent research, more so in case of a field advancing as
+        rapidly as LLMs, we will try our best to cover the important and well-established topics.
+</p-->
     <ul class="previous-offerings">
         {% for offer in site.data.previous_offering.offerings %}
         <li><a href="{{ offer.url }}" target="_blank">{{offer.title}}</a></li>
@@ -25,15 +37,17 @@ layout: default
 
     <div>
         <div style="width:60%; float: left">
-            
-            
+            <!-- <h2>Instructors</h2> -->
+            <!-- <div class="image--cover-container">
+                <img src="{{site.data.people.instructor.profile_pic | prepend: site.baseurl }}" class="image--cover">
+                <p>{{site.data.people.instructor.name}}</p>
+            </div> -->
 
             <div class="profile-pic-gallary ">
                 <h2>Instructors</h2>
-                {% if site.data.people.instructors.size == 0 %}<p>To be announced.</p>{% endif %}
                 {% for ins in site.data.people.instructors %}
                 <div class="image--cover-container">
-                    {% if ins.profile_pic %}<img src="{{ins.profile_pic | prepend: site.baseurl }}" class="image--cover">{% endif %}
+                    <img src="{{ins.profile_pic | prepend: site.baseurl }}" class="image--cover">
                     {% if ins.webpage %}
                     <p><a href="{{ ins.webpage }}" target="_blank">{{ins.name}}</a></p>
                     {% else %}
@@ -47,10 +61,9 @@ layout: default
         <div style="width:40%; float: left">
             <div class="profile-pic-gallary ">
                 <h2>Teaching Assistants</h2>
-                {% if site.data.people.teaching_assistants.size == 0 %}<p>To be announced.</p>{% endif %}
                 {% for ta in site.data.people.teaching_assistants %}
                 <div class="image--cover-container">
-                    {% if ta.profile_pic %}<img src="{{ta.profile_pic | prepend: site.baseurl }}" class="image--cover">{% endif %}
+                    <img src="{{ta.profile_pic | prepend: site.baseurl }}" class="image--cover">
                     {% if ta.webpage %}
                     <p><a href="{{ ta.webpage }}" target="_blank">{{ta.name}}</a></p>
                     {% else %}
@@ -64,23 +77,30 @@ layout: default
     <div style="width:100%; float: left">
         <h2>Logistics</h2>
         <ul>
-            <li><b>Lecture Timings:</b> {{ site.data.logistics.lecture_timings }}</li>
-            <li><b>Credits:</b> {{ site.data.logistics.credits }}</li>
-            <li><b>News and announcements:</b> {{ site.data.logistics.announcements }}</li>
-            <li><b>Assignment submission:</b> {{ site.data.logistics.assignment_submission }}</li>
-            <li><b>Attendance requirement:</b> {{ site.data.logistics.attendance_requirement }}</li>
-            <li><b>Audit policy:</b> {{ site.data.logistics.audit_policy }}</li>
-            <li><b>Tutorial Timings:</b> {{ site.data.logistics.tutorial_timings }}</li>
-        </ul>
-        <h2>Assessment Plan</h2>
-        {% if site.data.logistics.assessment.size > 0 %}
-        <ul>
-            {% for item in site.data.logistics.assessment %}
-            <li><b>{{ item.name }}:</b> {{ item.weight }}</li>
-            {% endfor %}
-        </ul>
-        {% else %}
-        <p>To be announced.</p>
-        {% endif %}
-    </div>
+            <li><b>Lecture Timings:</b> Slot A - Monday and Thursday (8:00 AM - 9:30 AM) at II-A 101, Bharti</li>
+            <li><b>Credits:</b> 3 credits (3-0-0)</li>
+            <!-- <li><b>Office hours:</b> Monday: 5 - 5:30 pm</li>
+                    <li><b>Classroom:</b> Bharti-301</li> -->
+            <li><b>News and announcements:</b> All the news and announcements will be posted on Piazza.</li>
+            <!-- <li><b>Piazza link:</b> Sign up for <a href="https://piazza.com/iit_delhi/fall2025/ail861ell8299"
+                            target="_blank">this
+                            class</a> on Piazza. Check your mail for the access code. Students are encouraged to ask
+                        questions and participate in discussions!</li> -->
+                    <li><b>Assignment submission:</b> All assignments should be submitted on Moodle.</li>
+                    <li><b>Attendance requirement:</b> A minimum of 75% attendance is required for the course.</li>
+                    <li><b>Audit policy:</b> A minimum grade of B- is required.</li>
+                    <li><b>Tutorial Timings:</b> TBD</li>
+                    <!-- <li><b>YouTube link:</b> The lecture recordings are uploaded on <a
+                    href="https://www.youtube.com/@lablcs2">this YouTube channel</a>.</li> -->
+                </ul>
+                <h2>Assessment Plan</h2>
+                <ul>
+                    <li><b>Daily Quiz:</b> 5%</li> 
+                    <li><b>Class Participation (Attendance, participation in discussions and interactions during lectures):</b> 5%</li> 
+                    <li><b>Assignments:</b> 20% (2 individual assignments – 10% each)</li> 
+                    <li><b>Quizzes:</b> 20% (4 quizzes – 5% each)</li> 
+                    <li><b>Minor Exam:</b> 25%</li> 
+                    <li><b>Major Exam:</b> 25%</li>
+                </ul>
+            </div>
 </div>

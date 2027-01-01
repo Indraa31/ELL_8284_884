@@ -4,4 +4,4 @@ title: Tutorials
 permalink: /tutorials/
 ---
 
-Tutorial materials will be posted here.
+Coming Soon. Stay Tuned.

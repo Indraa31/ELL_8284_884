@@ -1,27 +1,55 @@
-# Natural Language Processing — course website template
+# Introduction to Computer Architecture
 
-Semester II, 2026–27 · IIT Delhi
+### Course Code: ELL7282/ELL782
+### Offering Semester: Semester-I, 2026-27 
+This course introduces the core concepts of computer architecture, emphasizing the interface between software and hardware and the execution of programs on modern computer systems. Topics include the language of bits, instruction set architectures, assembly language, computer arithmetic, processor organization, and memory systems.
 
-A clean starting point derived from the supplied Jekyll course site. It contains no previous-course slides, quizzes, solutions, spreadsheets, lecture/assignment records, course staff photos, or old assessment and schedule data. The existing institutional logo, design, layouts, navigation, and Jekyll dependencies are retained.
+The course covers key architectural design principles such as pipelining, registers, memory hierarchy, and basic performance considerations, enabling students to understand how architectural decisions influence program behaviour. The course is intended for undergraduate students with prior exposure to programming and basic digital logic.
 
-## Configure the site
 
-- `_config.yml`: course code, title, semester, description, calendar embed URL, and GitHub Pages address. The URL and base path are set for `Indraa31/NLP_Sem2_26_27`.
-- `_config_local.yml`: corresponding standalone local-preview configuration.
-- `_data/people.yml`: staff names, profile paths, and links. Profile photos go in `_images/pp/`.
-- `_data/logistics.yml`, `_data/late_policy.yml`, `_data/previous_offering.yml`: course logistics, assessment, late policy, and previous offerings.
-- `course-plan.md`, `resources.md`, `tutorials.md`: edit the page content when confirmed.
 
-## Add materials
+### Pre-requisites
 
-Copy an appropriate example from `templates/` into the corresponding collection (`_lectures`, `_quizzes`, `_assignments`, `_events`, `_announcements`) and rename it to a `.md` file. Update all example titles, timestamps, descriptions, and links. The templates directory is excluded from the published website.
+#### Mandatory
+• Data Structures and Algorithms <br>
+• Python Programming <br>
+• Machine Learning <br>
 
-Upload actual files into the appropriate `static_files/` subdirectories: `ppts`, `exams`, `tutorials`, `assignments`, or `books`. Add download links only after the file exists. The zero-byte `.gitkeep` files simply preserve otherwise-empty directories in Git; they are not downloadable course content.
+#### Desirable
+• Deep Learning <br>
+• Natural Language Processing <br>
 
-## Local preview and GitHub Pages
+### Tentative Syllabus
+• Course Introduction <br>
+• Introduction to Natural Language Processing <br>
+• Introduction to Language Models <br>
+• Word Representation <br>
+• Neural Language Models <br>
+• Introduction to Transformer <br>
+• Pre-training Strategies <br>
+• Advanced Attention Mechanisms <br>
+• Mixture of Experts <br>
+• Scaling Laws <br>
+• Instruction Fine-tuning and In-context Learning <br>
+• Alignment <br>
+• Efficient Adaptation of LLMs <br>
+• Efficient Inference from LLMs <br>
+• Retrieval Augmentation <br>
+• Tool Augmentation <br>
+• Reasoning <br>
+• Vision Language Models <br>
+• Long-context LLMs <br>
+• Model Editing <br>
+• Bias, Toxicity and Hallucination <br>
+• Self-evolving LLMs <br>
+• Interpreting the Inner Workings of LLMs <br>
+• Conclusion <br>
 
-With Ruby and Bundler installed, run `bundle install`, then `bundle exec jekyll serve --config _config_local.yml`.
-
-For GitHub Pages, upload the **contents** of the extracted folder into the repository root, including the dotfiles, then select the publishing branch (normally `main`) and `/ (root)` in Settings → Pages. The intended URL is https://indraa31.github.io/NLP_Sem2_26_27/.
-
-If replacing an existing repository, remove obsolete files from the repository first; copying this template over old files alone will not delete them. Do not commit generated `_site/` output. Previously committed files may still exist in Git history.
+## Course Convener
+**Tanmoy Chakraborty** <br>
+Professor, Department of Electrical Engineering<br>
+and Yardi School of Artificial Intelligence<br>
+Indian Institute of Technology Delhi <br>
+IIT Delhi Main Rd, IIT Campus, Hauz Khas, New Delhi, Delhi 110016 <br>
+Office: 3B-7 (Block III, 3rd Floor) <br>
+E-Mail: tanchak@iitd.ac.in; chak.tanmoy.iit@gmail.com <br>

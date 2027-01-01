@@ -20,7 +20,7 @@ layout: page
 {% assign daily_quizzes = daily_quizzes | sort: "date" %}
 
 <h2 class="quiz-section-heading">Quizzes</h2>
-
+<p class="quiz-section-note">Four graded quizzes, 5% each.</p>
 {% if graded_quizzes.size > 0 %}
 <ul id="archive">
   {% for quiz in graded_quizzes %}
@@ -32,7 +32,7 @@ layout: page
 {% endif %}
 
 <h2 class="quiz-section-heading">Daily Quizzes</h2>
-
+<p class="quiz-section-note">Short in-class quizzes, 5% in total.</p>
 {% if daily_quizzes.size > 0 %}
 <ul id="archive">
   {% for quiz in daily_quizzes %}
