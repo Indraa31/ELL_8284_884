@@ -1,0 +1,86 @@
+---
+layout: default
+---
+
+<div class="home">
+
+    <h1>{{ site.course_name }} <br /> <span style="font-size: 20px;color: #0006;">{{ site.course_semester }}</span></h1>
+    {% include announcements.html %}
+    
+    <h2>Course Description</h2>
+    <p>{{ site.course_description }}</p>
+
+    
+
+    {% if site.data.previous_offering and site.data.previous_offering.offerings and
+    site.data.previous_offering.offerings.size > 0 %}
+    <h2>Previous Offerings</h2>
+    
+    <ul class="previous-offerings">
+        {% for offer in site.data.previous_offering.offerings %}
+        <li><a href="{{ offer.url }}" target="_blank">{{offer.title}}</a></li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+
+    <div>
+        <div style="width:60%; float: left">
+            
+            
+
+            <div class="profile-pic-gallary ">
+                <h2>Instructors</h2>
+                {% if site.data.people.instructors.size == 0 %}<p>To be announced.</p>{% endif %}
+                {% for ins in site.data.people.instructors %}
+                <div class="image--cover-container">
+                    {% if ins.profile_pic %}<img src="{{ins.profile_pic | prepend: site.baseurl }}" class="image--cover">{% endif %}
+                    {% if ins.webpage %}
+                    <p><a href="{{ ins.webpage }}" target="_blank">{{ins.name}}</a></p>
+                    {% else %}
+                    <p>{{ins.name}}</p>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div style="width:40%; float: left">
+            <div class="profile-pic-gallary ">
+                <h2>Teaching Assistants</h2>
+                {% if site.data.people.teaching_assistants.size == 0 %}<p>To be announced.</p>{% endif %}
+                {% for ta in site.data.people.teaching_assistants %}
+                <div class="image--cover-container">
+                    {% if ta.profile_pic %}<img src="{{ta.profile_pic | prepend: site.baseurl }}" class="image--cover">{% endif %}
+                    {% if ta.webpage %}
+                    <p><a href="{{ ta.webpage }}" target="_blank">{{ta.name}}</a></p>
+                    {% else %}
+                    <p>{{ta.name}}</p>
+                    {% endif %}
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    <div style="width:100%; float: left">
+        <h2>Logistics</h2>
+        <ul>
+            <li><b>Lecture Timings:</b> {{ site.data.logistics.lecture_timings }}</li>
+            <li><b>Credits:</b> {{ site.data.logistics.credits }}</li>
+            <li><b>News and announcements:</b> {{ site.data.logistics.announcements }}</li>
+            <li><b>Assignment submission:</b> {{ site.data.logistics.assignment_submission }}</li>
+            <li><b>Attendance requirement:</b> {{ site.data.logistics.attendance_requirement }}</li>
+            <li><b>Audit policy:</b> {{ site.data.logistics.audit_policy }}</li>
+            <li><b>Tutorial Timings:</b> {{ site.data.logistics.tutorial_timings }}</li>
+        </ul>
+        <h2>Assessment Plan</h2>
+        {% if site.data.logistics.assessment.size > 0 %}
+        <ul>
+            {% for item in site.data.logistics.assessment %}
+            <li><b>{{ item.name }}:</b> {{ item.weight }}</li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p>To be announced.</p>
+        {% endif %}
+    </div>
+</div>

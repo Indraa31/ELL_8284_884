@@ -1,0 +1,60 @@
+# Edit the course metadata below before publishing.
+course_code: TBD
+course_name: Natural Language Processing
+course_description: Course description to be announced.
+course_semester: Semester II, 2026-27
+baseurl: /NLP_Sem2_26_27
+url: https://indraa31.github.io
+schoolname: IIT Delhi
+schoolurl: https://www.lcs2.in
+twitter_username: lcs2lab
+address: 'Laboratory for Computational Social Systems (LCS2)
+
+  Indian Institute of Technology Delhi
+
+  Hauz Khas, New Delhi - 110016, India
+
+  '
+markdown: kramdown
+permalink: blog/:year/:month/:title
+excerpt_separator: <!--more-->
+include:
+- _images
+- _css
+exclude:
+- develop
+- templates
+- README.md
+- Gemfile
+- Gemfile.lock
+- Gemfile.simple
+dateformat: '%m/%d/%Y'
+future: true
+collections:
+  events:
+    output: true
+  lectures:
+    output: true
+  quizzes:
+    output: true
+  assignments:
+    output: true
+  announcements:
+    output: false
+defaults:
+- scope:
+    path: ''
+    type: assignments
+  values:
+    layout: assignment
+- scope:
+    path: ''
+    type: lectures
+  values:
+    layout: class_simple
+- scope:
+    path: ''
+    type: quizzes
+  values:
+    layout: class_simple
+calendar_embed_url: ''

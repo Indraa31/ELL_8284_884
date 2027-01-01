@@ -1,0 +1,13 @@
+---
+type: quiz
+category: quiz # or daily
+date: 2027-01-01T09:00:00+05:30
+format_date: TBD
+title: "Quiz title"
+hide_from_announcments: true
+links: []
+# links:
+#   - url: /static_files/exams/quiz-1.pdf
+#     name: questions
+---
+Add quiz details here.

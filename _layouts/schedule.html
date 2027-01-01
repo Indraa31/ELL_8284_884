@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<header class="post-header">
+    <h1 class="post-title">Schedule</h1>
+</header>
+{{ content }}
+{% if site.calendar_embed_url and site.calendar_embed_url != "" %}
+<div class="home" style="font-size: 0.8em;">
+    <iframe src="{{ site.calendar_embed_url | escape }}" title="Course calendar" style="border:0; width:100%;" height="600" frameborder="0" scrolling="no"></iframe>
+</div>
+{% else %}
+<p>The course schedule will be announced.</p>
+{% endif %}

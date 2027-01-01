@@ -1,0 +1,12 @@
+lecture_timings: "To be announced"
+credits: "To be announced"
+announcements: "To be announced"
+assignment_submission: "To be announced"
+attendance_requirement: "To be announced"
+audit_policy: "To be announced"
+tutorial_timings: "To be announced"
+assessment: []
+# Example assessment entry (uncomment and customize):
+# assessment:
+#   - name: Assignments
+#     weight: "TBD"

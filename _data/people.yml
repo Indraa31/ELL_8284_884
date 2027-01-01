@@ -1,0 +1,9 @@
+# Populate these lists before publishing the staff details.
+# Example:
+# instructors:
+#   - name: Instructor Name
+#     profile_pic: /_images/pp/instructor.jpg
+#     webpage: https://example.com
+instructors: []
+instructors_row_split: 3
+teaching_assistants: []
